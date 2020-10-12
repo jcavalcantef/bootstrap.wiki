@@ -1,4 +1,5 @@
-Identifique a origem da fonte, exemplo : https://fonts.googleapis.com/css2?family=Sofia&display=swap
+Identifique a origem da fonte, exemplo: 
+https://fonts.googleapis.com/css2?family=Sofia&display=swap
 
 No arquivo .css inserir o código da fonte
 ```css
@@ -13,7 +14,8 @@ No arquivo .css inserir o código da fonte
 ```
 --------------------------------------------------------------------------------------------------------------------------------
 
-Identifique a origem da fonte, exemplo : Fonte : https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap
+Identifique a origem da fonte, exemplo: 
+https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap
 ```css
 /* latin */
 @font-face {
